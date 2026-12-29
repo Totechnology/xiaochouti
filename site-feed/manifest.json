@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "slug": "xiaochouti",
+  "name": "小抽屉",
+  "nameEn": "Drawer (小抽屉)",
+  "appType": "free",
+  "platform": "macos",
+  "sortOrder": 30,
+  "githubUrl": "https://github.com/Totechnology/xiaochouti",
+  "cliInstall": "",
+  "tagline": "一键智能整理、多步撤销重做、布局时光机备份恢复、文件夹个性封面与 ⌥↵ 搜索定位——原生毛玻璃启动台，小宠物陪你收拾桌面。",
+  "taglineEn": "Native frosted-glass launcher with one-click smart organize, multi-step undo/redo, layout snapshots & import/export, custom folder covers, ⌥↵ search locate, and an interactive drawer pet.",
+  "icon": "icon.png",
+  "hero21x9": "hero-21x9.webp",
+  "featureQuad": [
+    {
+      "image": "quad-1.webp",
+      "isNew": true,
+      "versionTag": "v1.6 · 最新",
+      "versionTagEn": "v1.6 · NEW",
+      "title": "一键智能整理：预览改归类、自动备份与小宠物互动",
+      "titleEn": "One-Click Smart Organize with Preview, Backup & Pet Reactions",
+      "caption": "按开发、设计、办公、影音、社交、工具离线自动归类；支持勾选分类、保留已有文件夹、点标签改归类并记住选择。整理前自动快照，完成后 ⌘Z 随时撤销，小宠物探头提示并鼓掌庆祝。",
+      "captionEn": "Offline categories for dev, design, office, media, social and tools. Toggle buckets, keep existing folders, reassign apps with remembered overrides, auto-snapshot before applying, undo with ⌘Z, and watch your pet cheer."
+    },
+    {
+      "image": "quad-1.webp",
+      "isNew": false,
+      "versionTag": "毛玻璃 & 小宠物",
+      "versionTagEn": "Glass & Drawer Pet",
+      "title": "科技毛玻璃主题配色 & 右下角互动抽屉小宠物",
+      "titleEn": "6 Frosted-Glass Themes & Interactive Drawer Pet",
+      "caption": "升级 6 套全局毛玻璃配色与自定义取色、单文件夹独立配色；右下角毛玻璃小宠物支持每日投喂与 100 句不重复语录互动。",
+      "captionEn": "6 glass presets + custom tint, per-folder glass colors, and a corner Drawer Pet with daily feeding and 100 unique quotes."
+    },
+    {
+      "image": "quad-2.webp",
+      "isNew": false,
+      "versionTag": "批量整理",
+      "versionTagEn": "Batch Organize",
+      "title": "跨页多选批量移动与一键归组新建文件夹",
+      "titleEn": "Multi-Page Batch Selection & Instant Folder Grouping",
+      "caption": "按 ⌘B 进入批量模式，支持 ⌘A 全选本页、Shift 连选，跨页勾选多个图标一次性移至目标页或合并建夹。",
+      "captionEn": "Press ⌘B to check apps across multiple pages and move them or group into a new folder in a single action."
+    },
+    {
+      "image": "quad-3.webp",
+      "isNew": false,
+      "versionTag": "拼音秒搜",
+      "versionTagEn": "Pinyin Search",
+      "title": "中文 / 英文 / 拼音首字母秒搜与全键盘快捷键",
+      "titleEn": "Instant Pinyin Initials Search & Keyboard Navigation",
+      "caption": "Control + Option + 空格随时唤出，直接输入 wx 查微信、zd 查终端，⌘1–⌘9 瞬时跳页。",
+      "captionEn": "Summon via Control+Option+Space, type Pinyin initials (e.g. wx, zd) to filter apps inside folders, and jump pages with ⌘1–⌘9."
+    }
+  ],
+  "description": "## 开始使用\n\n1. 下载通用包 `DMG` 或 `ZIP`（同时支持 Apple Silicon 与 Intel Mac，需 macOS 13.0+），将 **小抽屉.app** 拖入「应用程序」。\n2. 按 **Control + Option + 空格** 或点按 Dock 图标唤出；按 `Esc` 收回后台，按 `⌘Q` 彻底退出。\n3. 首次跨机打开若遇系统提示无法验证开发者，在终端执行：\n\n```bash\nxattr -dr com.apple.quarantine /Applications/小抽屉.app\n```\n\n## v1.6「收拾一下」新功能\n\n- **一键智能整理（⌘G）**：完全离线按开发、设计、办公、影音、社交、系统工具等分类，整理前预览确认、勾选分类、保留原有文件夹；点右侧分类标签手动改归类并自动记住选择，重大整理前自动备份。\n- **多步撤销与重做**：`⌘Z` 撤销、`⇧⌘Z` 重做，覆盖移动、建夹、解散文件夹、改色、封面与智能整理。\n- **布局备份与恢复**：保留最近 15 份自动快照，支持手动保存快照、一键恢复、导出/导入 JSON 布局文件；跨机按 Bundle ID 匹配应用，未安装应用自动提示并跳过。\n- **文件夹个性封面**：支持 Emoji、SF Symbols 系统符号、文件夹内应用缩略图三种封面，也可恢复默认九宫格缩略图，与毛玻璃配色自由组合。\n- **搜索定位（⌥ Return）**：搜索到应用后按 `⌥ Return` 自动跳到所在页、打开所在文件夹、高亮弹跳目标图标并提示位置。\n- **小宠物整理互动与新应用提醒**：整理前探头提醒备份，完成后鼓掌撒花庆祝，检测到新装应用主动打招呼；低打扰、零敏感权限。\n\n## 常用快捷键\n\n| 操作 | 快捷键 / 方式 |\n| :--- | :--- |\n| 唤出 / 收起 | `Control + Option + 空格` / `Esc` 或 `⌘W` |\n| 智能整理 | `⌘G` |\n| 撤销 / 重做布局操作 | `⌘Z` / `⇧⌘Z`（文本框聚焦时撤销文字） |\n| 搜索定位到原位置 | 搜索后按 `⌥ Return`（`⌘ Return` 在访达中显示） |\n| 搜索应用 | 直接输入中文、英文、全拼或拼音首字母（如 `wx`、`zd`） |\n| 批量移动模式 | `⌘B` 开启，`⌘A` 全选本页，`Shift` 连选 |\n| 快速跳页 | 触控板双指滑动、空白处拖拽、或 `⌘1` – `⌘9` |\n| 布局与备份 / 偏好设置 | 齿轮菜单「布局与备份…」 / `⌘,` |",
+  "descriptionEn": "## Getting Started\n\n1. Download the Universal `DMG` or `ZIP` (`arm64 + x86_64`, macOS 13.0+) and drag **小抽屉.app** into **Applications**.\n2. Press **Control + Option + Space** to summon, `Esc` to hide, and `⌘Q` to quit.\n3. If macOS Gatekeeper prompts on first launch:\n\n```bash\nxattr -dr com.apple.quarantine /Applications/小抽屉.app\n```\n\n## What's New in 1.6 \"Tidy Up\"\n\n- **One-click Smart Organize (⌘G)**: Fully offline grouping into Dev, Design, Office, Media, Social, System Tools and Other. Preview before applying, toggle categories, keep existing folders, and click an app's category tag to reassign it (choices are remembered). Auto-backup before major changes.\n- **Multi-step Undo & Redo**: `⌘Z` / `⇧⌘Z` for moves, folder grouping, folder dissolve, colors, covers and smart organize.\n- **Layout Backup & Restore**: Keeps the 15 most recent snapshots, supports named manual snapshots, one-click restore, and JSON export/import. Cross-Mac matching by Bundle ID skips uninstalled apps with a clear report.\n- **Custom Folder Covers**: Choose Emoji, SF Symbols, or an app icon from inside the folder, paired with frosted-glass colors—or revert to the classic 3×3 mini-icon grid.\n- **Search Locate (`⌥ Return`)**: Jump straight to the original page, open the containing folder, bounce & spotlight the app icon, and see a location banner.\n- **Pet Companion & New App Alerts**: Your corner pet peeks out before organizing (with backup reminder), claps to celebrate afterwards, and greets newly installed apps—all with zero special permissions.\n\n## Shortcuts\n\n| Action | Shortcut |\n| :--- | :--- |\n| Summon / Hide | `Control + Option + Space` / `Esc` or `⌘W` |\n| Smart Organize | `⌘G` |\n| Undo / Redo layout | `⌘Z` / `⇧⌘Z` (standard text undo when typing) |\n| Locate in original spot | `⌥ Return` in search results (`⌘ Return` reveals in Finder) |\n| Search | Chinese, English, full Pinyin or Pinyin initials (e.g. `wx`, `zd`) |\n| Batch select | `⌘B`, `⌘A` for page, `Shift` for range |\n| Jump pages | Two-finger swipe, drag background, or `⌘1`–`⌘9` |\n| Preferences | `⌘,` |",
+  "releases": [
+    {
+      "version": "1.6",
+      "buildNumber": "6",
+      "platformLabel": "DMG",
+      "releaseDate": "2026-12-29T03:33:13.000Z",
+      "minSystem": "13.0",
+      "installerPath": "小抽屉-1.6.dmg",
+      "changelog": "- 新增一键智能整理（`⌘G`）：离线自动分类、预览勾选、保留已有文件夹、手动改归类并记住选择，整理前自动备份。\n- 新增多步撤销与重做（`⌘Z` / `⇧⌘Z`），解散文件夹原位展开且单次撤销即可还原。\n- 新增布局备份与恢复：保留最近 15 份快照、手动保存/恢复、JSON 导入导出，跨机按 Bundle ID 匹配并跳过未安装应用。\n- 新增文件夹个性封面：Emoji、SF Symbols、应用缩略图三种样式搭配毛玻璃配色。\n- 新增搜索定位（`⌥ Return`）：自动跳页、打开所在文件夹并高亮弹跳目标图标。\n- 新增小宠物整理提示、完成鼓掌庆祝与新安装应用提醒；安装包仍为通用包（arm64 + x86_64）。",
+      "changelogEn": "- Added one-click Smart Organize (`⌘G`): offline categories, preview & selection toggles, keep existing folders, remembered manual overrides, and automatic pre-organize backup.\n- Added multi-step Undo/Redo (`⌘Z` / `⇧⌘Z`); folder dissolve expands in place and restores in a single undo.\n- Added Layout Backup & Restore: 15 recent snapshots, named manual snapshots, JSON export/import, and cross-Mac Bundle ID matching that skips missing apps.\n- Added custom folder covers (Emoji, SF Symbols, or in-folder app thumbnail) with frosted-glass colors.\n- Added Search Locate (`⌥ Return`): jumps to the page, opens the folder, and spotlights the app icon.\n- Pet now prompts before organizing, claps to celebrate, and greets newly installed apps. Universal binary (arm64 + x86_64)."
+    },
+    {
+      "version": "1.6-zip",
+      "buildNumber": "6",
+      "platformLabel": "ZIP",
+      "releaseDate": "2026-12-29T03:33:13.000Z",
+      "minSystem": "13.0",
+      "installerPath": "小抽屉.zip",
+      "changelog": "- **小抽屉 1.6 通用 ZIP 便携压缩包（arm64 + x86_64）**，解压即用，包含智能整理、撤销重做、布局备份、个性封面与搜索定位全部新特性。",
+      "changelogEn": "- **小抽屉 1.6 Universal ZIP (arm64 + x86_64)** — portable archive with Smart Organize, Undo/Redo, Layout Backup, Folder Covers and Search Locate."
+    },
+    {
+      "version": "1.5",
+      "buildNumber": "150",
+      "platformLabel": "DMG",
+      "releaseDate": "2026-12-21T10:21:00.000Z",
+      "minSystem": "13.0",
+      "installerPath": "小抽屉-1.5.dmg",
+      "changelog": "- **Universal DMG 安装包（arm64 + x86_64）**。\n- 升级 6 套科技毛玻璃配色、单文件夹独立背景色与自定义取色。\n- 新增右侧互动抽屉小宠物（每日 5 次投喂、100 句不重复语录）。\n- 新增文件夹内拖动实时让位排序与弹簧速度延续翻页动效。",
+      "changelogEn": "- **Universal DMG installer (arm64 + x86_64)**.\n- Upgraded 6 frosted-glass themes, custom color picker & per-folder colors.\n- Added interactive corner Drawer Pet with daily feeding and 100 unique quotes.\n- Added live spring reordering inside folders."
+    },
+    {
+      "version": "1.5-zip",
+      "buildNumber": "150",
+      "platformLabel": "ZIP",
+      "releaseDate": "2026-12-21T10:20:00.000Z",
+      "minSystem": "13.0",
+      "installerPath": "小抽屉.zip",
+      "changelog": "- **Universal ZIP 便携压缩包（arm64 + x86_64）**，解压即用。",
+      "changelogEn": "- **Portable Universal ZIP archive (arm64 + x86_64)** — unzip and run."
+    }
+  ]
+}

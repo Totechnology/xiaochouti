@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+.build.*
+*.app/
+*.dmg
+/小抽屉.zip
+/预览/
+.workbuddy/
