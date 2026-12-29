@@ -1,0 +1,8 @@
+
+# AI 搜索范围 · 第二轮
+.build/
+.tools/
+**/*.app/
+*.dmg
+*.zip
+AI_LOG.archive-*.md
