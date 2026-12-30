@@ -224,6 +224,43 @@ enum LauncherTests {
         launcher.store.reset()
         launcher.reload()
 
+        // Regression: dropping an app anywhere in a folder cell (label / edge) must group it
+        // instead of falling into reorder preview and sliding the folder out from under the pointer.
+        launcher.homePage = 0
+        launcher.reload()
+        launcher.layoutSubtreeIfNeeded()
+        if let folderIdx = grid.items.firstIndex(where: { $0.isFolder }),
+           let appIdx = grid.items.firstIndex(where: { !$0.isFolder }),
+           folderIdx < grid.pageSize, appIdx < grid.pageSize,
+           let folderBtn = grid.buttons.first(where: { $0.index == folderIdx }),
+           let appBtn = grid.buttons.first(where: { $0.index == appIdx }) {
+            let draggedID = grid.items[appIdx].id
+            let targetFolderID = grid.items[folderIdx].id
+            // Bottom-right corner of the cell, well outside the old 56%×64% icon core.
+            let corner = folderBtn.convert(CGPoint(x: folderBtn.bounds.maxX - 8, y: folderBtn.bounds.maxY - 6), to: nil)
+            func synthetic(_ type: NSEvent.EventType, _ p: CGPoint) -> NSEvent {
+                NSEvent.mouseEvent(with: type, location: p, modifierFlags: [], timestamp: 3,
+                                   windowNumber: window.windowNumber, context: nil, eventNumber: 1,
+                                   clickCount: 1, pressure: 0.5)!
+            }
+            let start = center(appBtn)
+            appBtn.mouseDown(with: synthetic(.leftMouseDown, start))
+            launcher.continuePress(synthetic(.leftMouseDragged, corner))
+            precondition(grid.layer?.animation(forKey: "dragShift") == nil)
+            if case .group(let target)? = launcher.drag?.drop {
+                precondition(target == targetFolderID)
+            } else {
+                preconditionFailure("Expected folder drop target anywhere in the cell")
+            }
+            launcher.finishPress(synthetic(.leftMouseUp, corner))
+            let movedIntoFolder = launcher.store.tiles.first(where: { $0.id == targetFolderID })?.appIDs.contains(draggedID) ?? false
+            precondition(movedIntoFolder)
+            launcher.store.reset()
+            launcher.reload()
+        } else {
+            preconditionFailure("Default layout must expose a folder and a loose app on page 1")
+        }
+
         // Verify pet stays in the right margin, clear of closeButton and window edge, and bubble passes clicks through.
         precondition(launcher.pet.hitTest(CGPoint(x: launcher.pet.frame.midX, y: launcher.pet.frame.midY)) === launcher.pet)
         precondition(launcher.pet.bubble.hitTest(CGPoint(x: launcher.pet.bubble.frame.midX, y: launcher.pet.bubble.frame.midY)) == nil)

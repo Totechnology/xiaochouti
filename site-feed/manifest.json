@@ -16,8 +16,8 @@
     {
       "image": "quad-1.webp",
       "isNew": true,
-      "versionTag": "v1.6 · 最新",
-      "versionTagEn": "v1.6 · NEW",
+      "versionTag": "v1.6.1 · 最新",
+      "versionTagEn": "v1.6.1 · NEW",
       "title": "一键智能整理：预览改归类、自动备份与小宠物互动",
       "titleEn": "One-Click Smart Organize with Preview, Backup & Pet Reactions",
       "caption": "按开发、设计、办公、影音、社交、工具离线自动归类；支持勾选分类、保留已有文件夹、点标签改归类并记住选择。整理前自动快照，完成后 ⌘Z 随时撤销，小宠物探头提示并鼓掌庆祝。",
@@ -57,6 +57,26 @@
   "description": "## 开始使用\n\n1. 下载通用包 `DMG` 或 `ZIP`（同时支持 Apple Silicon 与 Intel Mac，需 macOS 13.0+），将 **小抽屉.app** 拖入「应用程序」。\n2. 按 **Control + Option + 空格** 或点按 Dock 图标唤出；按 `Esc` 收回后台，按 `⌘Q` 彻底退出。\n3. 首次跨机打开若遇系统提示无法验证开发者，在终端执行：\n\n```bash\nxattr -dr com.apple.quarantine /Applications/小抽屉.app\n```\n\n## v1.6「收拾一下」新功能\n\n- **一键智能整理（⌘G）**：完全离线按开发、设计、办公、影音、社交、系统工具等分类，整理前预览确认、勾选分类、保留原有文件夹；点右侧分类标签手动改归类并自动记住选择，重大整理前自动备份。\n- **多步撤销与重做**：`⌘Z` 撤销、`⇧⌘Z` 重做，覆盖移动、建夹、解散文件夹、改色、封面与智能整理。\n- **布局备份与恢复**：保留最近 15 份自动快照，支持手动保存快照、一键恢复、导出/导入 JSON 布局文件；跨机按 Bundle ID 匹配应用，未安装应用自动提示并跳过。\n- **文件夹个性封面**：支持 Emoji、SF Symbols 系统符号、文件夹内应用缩略图三种封面，也可恢复默认九宫格缩略图，与毛玻璃配色自由组合。\n- **搜索定位（⌥ Return）**：搜索到应用后按 `⌥ Return` 自动跳到所在页、打开所在文件夹、高亮弹跳目标图标并提示位置。\n- **小宠物整理互动与新应用提醒**：整理前探头提醒备份，完成后鼓掌撒花庆祝，检测到新装应用主动打招呼；低打扰、零敏感权限。\n\n## 常用快捷键\n\n| 操作 | 快捷键 / 方式 |\n| :--- | :--- |\n| 唤出 / 收起 | `Control + Option + 空格` / `Esc` 或 `⌘W` |\n| 智能整理 | `⌘G` |\n| 撤销 / 重做布局操作 | `⌘Z` / `⇧⌘Z`（文本框聚焦时撤销文字） |\n| 搜索定位到原位置 | 搜索后按 `⌥ Return`（`⌘ Return` 在访达中显示） |\n| 搜索应用 | 直接输入中文、英文、全拼或拼音首字母（如 `wx`、`zd`） |\n| 批量移动模式 | `⌘B` 开启，`⌘A` 全选本页，`Shift` 连选 |\n| 快速跳页 | 触控板双指滑动、空白处拖拽、或 `⌘1` – `⌘9` |\n| 布局与备份 / 偏好设置 | 齿轮菜单「布局与备份…」 / `⌘,` |",
   "descriptionEn": "## Getting Started\n\n1. Download the Universal `DMG` or `ZIP` (`arm64 + x86_64`, macOS 13.0+) and drag **小抽屉.app** into **Applications**.\n2. Press **Control + Option + Space** to summon, `Esc` to hide, and `⌘Q` to quit.\n3. If macOS Gatekeeper prompts on first launch:\n\n```bash\nxattr -dr com.apple.quarantine /Applications/小抽屉.app\n```\n\n## What's New in 1.6 \"Tidy Up\"\n\n- **One-click Smart Organize (⌘G)**: Fully offline grouping into Dev, Design, Office, Media, Social, System Tools and Other. Preview before applying, toggle categories, keep existing folders, and click an app's category tag to reassign it (choices are remembered). Auto-backup before major changes.\n- **Multi-step Undo & Redo**: `⌘Z` / `⇧⌘Z` for moves, folder grouping, folder dissolve, colors, covers and smart organize.\n- **Layout Backup & Restore**: Keeps the 15 most recent snapshots, supports named manual snapshots, one-click restore, and JSON export/import. Cross-Mac matching by Bundle ID skips uninstalled apps with a clear report.\n- **Custom Folder Covers**: Choose Emoji, SF Symbols, or an app icon from inside the folder, paired with frosted-glass colors—or revert to the classic 3×3 mini-icon grid.\n- **Search Locate (`⌥ Return`)**: Jump straight to the original page, open the containing folder, bounce & spotlight the app icon, and see a location banner.\n- **Pet Companion & New App Alerts**: Your corner pet peeks out before organizing (with backup reminder), claps to celebrate afterwards, and greets newly installed apps—all with zero special permissions.\n\n## Shortcuts\n\n| Action | Shortcut |\n| :--- | :--- |\n| Summon / Hide | `Control + Option + Space` / `Esc` or `⌘W` |\n| Smart Organize | `⌘G` |\n| Undo / Redo layout | `⌘Z` / `⇧⌘Z` (standard text undo when typing) |\n| Locate in original spot | `⌥ Return` in search results (`⌘ Return` reveals in Finder) |\n| Search | Chinese, English, full Pinyin or Pinyin initials (e.g. `wx`, `zd`) |\n| Batch select | `⌘B`, `⌘A` for page, `Shift` for range |\n| Jump pages | Two-finger swipe, drag background, or `⌘1`–`⌘9` |\n| Preferences | `⌘,` |",
   "releases": [
+    {
+      "version": "1.6.1",
+      "buildNumber": "7",
+      "platformLabel": "DMG",
+      "releaseDate": "2026-12-30T01:17:36.000Z",
+      "minSystem": "13.0",
+      "installerPath": "小抽屉-1.6.1.dmg",
+      "changelog": "- 修复单个应用拖入已有文件夹的命中判定：目标文件夹整个单元格（含标题与边缘）均可松开加入，不再需要瞄准图标中央，也不会被排序预览把文件夹挤走；批量移动拖入文件夹同步生效。",
+      "changelogEn": "- Fixed single-app drop targeting on existing folders: the entire folder cell (icon, label and edges) now accepts the drop without being displaced by reorder preview; applies to batch drags too."
+    },
+    {
+      "version": "1.6.1-zip",
+      "buildNumber": "7",
+      "platformLabel": "ZIP",
+      "releaseDate": "2026-12-30T01:17:36.000Z",
+      "minSystem": "13.0",
+      "installerPath": "小抽屉.zip",
+      "changelog": "- **小抽屉 1.6.1 通用 ZIP 便携压缩包（arm64 + x86_64）**，含拖入文件夹命中判定修复。",
+      "changelogEn": "- **小抽屉 1.6.1 Universal ZIP (arm64 + x86_64)** — includes the folder drop-target fix."
+    },
     {
       "version": "1.6",
       "buildNumber": "6",

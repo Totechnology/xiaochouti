@@ -76,3 +76,10 @@
 - 文件：`Sources/`（新增 4 个面板/逻辑文件并改数据与视图层）、`Resources/Info.plist`、`Tests/`、`test.sh`、`README.md`、`package-dmg.sh`、`.gitignore`、`site-feed/`、`AI_LOG.md`。
 - 验证：`./test.sh` 全绿；`./build.sh`、`./package-dmg.sh` 产出并验签通用 DMG/ZIP；GitHub v1.6 Release 上传附件；本地 3000 中英页、图片、appcast 200，下载包逐字节一致。未测 Intel 实机。
 - 交接：个人站仅同步本地库未上公网，网站既有未提交改动保留。
+
+## 2026-12-30 09:17 +08:00 | WorkBuddy | 修复拖入文件夹判定并发布 1.6.1
+- 目的：修复单应用拖入已有文件夹命中区过小、易被排序预览挤走的问题。
+- 改动：文件夹目标接受整个单元格（含标题和边缘），不再要求图标中央；单应用与批量拖入均生效，应用间新建文件夹仍保留内圈保护区。版本升至 1.6.1 (7)，更新 README、site-feed 清单。
+- 文件：`Sources/Drag.swift`、`Tests/LauncherTests.swift`、`Resources/Info.plist`、`README.md`、`site-feed/manifest.json`、`AI_LOG.md`。
+- 验证：`./test.sh` 全绿（新增单元格角落拖入文件夹回归断言）；`./build.sh`、`./package-dmg.sh` 产出通用 DMG/ZIP 并验签。
+- 交接：展示图沿用 1.6 截图，无新界面变化。

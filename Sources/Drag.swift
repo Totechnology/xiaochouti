@@ -114,7 +114,14 @@ extension LauncherView {
               let target = active.buttons.first(where: { $0.index == index }) else { return }
         let slot = target.convert(p, from: self)
         let inner = target.iconFrame.insetBy(dx: target.iconFrame.width * 0.22, dy: target.iconFrame.height * 0.18)
-        if drag.folder == nil && !drag.button.tile.isFolder && !batchIncludesFolder && inner.contains(slot) {
+        // Folders accept the entire cell, including the label and cell edges. Using the
+        // small app-merge core here used to let the reorder preview take over and slide
+        // the folder out from under the pointer while the user was aiming at it.
+        let intoFolder = drag.folder == nil && target.tile.isFolder
+            && (batch.active ? !batchIncludesFolder : !drag.button.tile.isFolder)
+        let ontoApp = drag.folder == nil && !target.tile.isFolder && !drag.button.tile.isFolder
+            && !batchIncludesFolder && inner.contains(slot)
+        if intoFolder || ontoApp {
             active.clearPreviewOrder()
             drag.drop = .group(target.tile.id)
             drag.highlight(target)
